@@ -2,4 +2,11 @@
 #EXTINF:-1 tvg-id="Ocko.cz@SD",Ocko
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima.cz@SD",Prima
-http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
+http://88.212.15.50/live/prima_avc_25p/playlist.m3u8#EXTINF:-1 tvg-id="OckoExpres.cz@SD",Ocko Expres
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
+#EXTINF:-1 tvg-id="OckoGold.cz@SD",Ocko Gold
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimaCool.cz@SD",Prima COOL
+http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
+#EXTINF:-1 tvg-id="PrimaLove.cz@SD",Prima LOVE
+http://88.212.15.50/live/prima_love_cz_avc/index.m3u8
