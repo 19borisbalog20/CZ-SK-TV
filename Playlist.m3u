@@ -38,19 +38,19 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Film+" tvg-id="FilmPlus.cz@SD" tvg-logo="https://i.imgur.com/OBYuY3S.png",Film+
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Markíza" tvg-id="Markiza.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Mark%C3%ADza_%282022%29.svg/2560px-Mark%C3%ADza_%282022%29.svg.png",Markíza
-http://88.212.15.19/live/test_markiza_25p/playlist.m3u8
+https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
 #EXTINF:-1 tvg-name="Markíza Krimi" tvg-id="MarkizaKrimi.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Mark%C3%ADza_Krimi_Logo_2022.svg/2560px-Mark%C3%ADza_Krimi_Logo_2022.svg.png",Markíza Krimi
 https://cdnsk003.panaccess.com/local/Markiza_krimi/index.m3u8
 #EXTINF:-1 tvg-name="Markíza Klasik" tvg-id="MarkizaKlasik.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Mark%C3%ADza_Klasik.svg/2560px-Mark%C3%ADza_Klasik.svg.png",Markíza Klasik
 https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
 #EXTINF:-1 tvg-name="Dajto" tvg-id="Dajto.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Dajto.png",Dajto
-http://88.212.15.19/live/test_dajto_25p/playlist.m3u8
+http://212.102.38.45/live/test_dajto_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="JOJ" tvg-id="JOJ.sk" tvg-logo="https://www.absolventi.stuba.sk/dokumenty/firmy/loga_web/joj-logo_horizontal_a.png",JOJ
-http://88.212.15.19/live/test_joj_25p/playlist.m3u8
+http://212.102.38.45/live/test_joj_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="JOJ Plus" tvg-id="JOJPlus.sk" tvg-logo="https://i.imgur.com/fKPliTj.png",JOJ Plus
-http://88.212.15.19/live/test_pluska_25p/playlist.m3u8
+http://212.102.38.45/live/test_pluska_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="JOJ Cinema" tvg-id="JOJCinema.sk" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/jojcinema.png",JOJ Cinema
-http://88.212.15.19/live/test_joj_cinema_25p/playlist.m3u8
+http://212.102.38.45/live/test_joj_cinema_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="ČT24" tvg-id="CT24.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png",ČT24
 http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="CNN Prima NEWS" tvg-id="CNNPrimaNews.cz@SD" tvg-logo="https://i.imgur.com/elZyUjX.png",CNN Prima NEWS
