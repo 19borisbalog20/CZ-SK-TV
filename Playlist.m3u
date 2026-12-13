@@ -4,7 +4,7 @@ http://212.102.38.45/live/nova_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Nova Cinema" tvg-id="NovaCinema.cz",Nova Cinema
 http://212.102.38.45/live/nova_cinema_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Doma" tvg-id="Doma.sk",TV Doma
-http://88.202.231.174:80/live/doma_hd_4500_atk/playlist.m3u8
+http://212.102.38.45/live/test_doma_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="ČT1" tvg-id="CT1.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png",ČT1
 http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="ČT2" tvg-id="CT2.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%C4%8CT2_logo_2012.svg/960px-%C4%8CT2_logo_2012.svg.png",ČT2
