@@ -71,8 +71,12 @@ http://88.212.15.50/live/test_nicktoons/playlist.m3u8
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ČT Déčko / ČT art" tvg-id="CTDecko.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png",ČT Déčko / ČT art
 http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="RiK" tvg-id="Rik.sk" tvg-logo="https://static.sweet.tv/images/icons/channels/v2/725-rik-tv-hd.png",RiK
+http://88.212.15.19/live/test_rik/playlist.m3u8
 #EXTINF:-1 tvg-name="Duck TV" tvg-id="DuckTV.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/de/3/31/Duck_TV.png",Duck TV
 https://dash2.antik.sk/live/duck_tv/index.m3u8
+#EXTINF:-1 tvg-name="Lala TV" tvg-id="LalaTV.sk" tvg-logo="https://static.sweet.tv/images/icons/channels/v2/810-lala-tv-hd.png",Lala TV
+http://88.212.15.19/live/test_lala_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Prima COOL" tvg-id="PrimaCool.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Prima_Cool_logo_zelen%C3%A9.png/960px-Prima_Cool_logo_zelen%C3%A9.png",Prima COOL
 http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
 #EXTINF:-1 tvg-name="Prima SHOW" tvg-id="PrimaShow.cz@SD" tvg-logo="https://i.imgur.com/XbwAwkp.png",Prima SHOW
