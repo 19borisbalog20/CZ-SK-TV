@@ -85,6 +85,14 @@ http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
 http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 tvg-name="ČT Sport" tvg-id="CTSport.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png",ČT Sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Sport 3" tvg-id="NovaSport3.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/Nova_Sport_3.png",Nova Sport 3
+http://185.188.188.237:5000/live/novasport3/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Sport 4" tvg-id="NovaSport4.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Nova_Sport_4_2024.png",Nova Sport 4
+http://185.188.188.237:5000/live/novasport4/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Sport 5" tvg-id="NovaSport5.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/Nova_Sport_5_2024.png",Nova Sport 5
+http://185.188.188.237:5000/live/novasport5/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Sport 6" tvg-id="NovaSport6.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Nova_Sport_6_2024.png",Nova Sport 6
+https://176.116.105.82/NovaSport6_HD/index.m3u8
 #EXTINF:-1 tvg-name="Eurosport 1" tvg-id="Eurosport1.fr@Czechia" tvg-logo="https://i.imgur.com/olQJgm7.png",Eurosport 1
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Eurosport 2" tvg-id="Eurosport2.fr@Czechia" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2
