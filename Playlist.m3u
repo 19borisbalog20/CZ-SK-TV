@@ -3,6 +3,14 @@
 http://212.102.38.45/live/nova_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Nova Cinema" tvg-id="NovaCinema.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png",Nova Cinema
 http://212.102.38.45/live/nova_cinema_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Krimi" tvg-id="NovaKrimi.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/Logo_Nova_Krimi.png",Nova Krimi
+http://88.212.15.19/live/nova_gold_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Action" tvg-id="NovaAction.cz" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novaaction.png",Nova Action
+http://212.102.38.45/live/nova_action_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Fun" tvg-id="NovaFun.cz" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novafun.png",Nova Fun
+http://88.212.15.19/live/nova_fun_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Lady" tvg-id="NovaLady.cz" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novalady.png",Nova Lady
+http://88.212.15.19/live/test_nova_lady_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="ČT1" tvg-id="CT1.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png",ČT1
 http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="ČT2" tvg-id="CT2.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%C4%8CT2_logo_2012.svg/960px-%C4%8CT2_logo_2012.svg.png",ČT2
@@ -85,10 +93,6 @@ http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
 http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 tvg-name="ČT Sport" tvg-id="CTSport.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png",ČT Sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 tvg-name="TRT 1" tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",TRT 1
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-name="TRT Spor" tvg-id="TRTSpor.tr" tvg-logo="https://i.imgur.com/6tv0zxh.png",TRT Spor
-https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="Eurosport 1" tvg-id="Eurosport1.fr@Czechia" tvg-logo="https://i.imgur.com/olQJgm7.png",Eurosport 1
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Eurosport 2" tvg-id="Eurosport2.fr@Czechia" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2
