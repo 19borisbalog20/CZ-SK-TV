@@ -143,22 +143,6 @@ http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Sport2" tvg-id="Sport2.cz" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/sport2.png",Sport2
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-name="Nova Sport 1" tvg-id="Nova.Sport.1.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Nova_Sport_1_2024.png",Nova Sport 1
-https://176.116.105.82/Nova_Sport1_HD/index.m3u8
-#EXTINF:-1 tvg-name="Nova Sport 2" tvg-id="Nova.Sport.2.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png",Nova Sport 2
-https://176.116.105.82/NovaSport2_HD/index.m3u8
-#EXTINF:-1 tvg-name="Nova Sport 3" tvg-id="Nova.Sport.3.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/Nova_Sport_3.png",Nova Sport 3
-https://176.116.105.82/NovaSport3_HD/index.m3u8
-#EXTINF:-1 tvg-name="Nova Sport 4" tvg-id="Nova.Sport.4.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Nova_Sport_4_2024.png",Nova Sport 4
-https://176.116.105.82/NovaSport4_HD/index.m3u8
-#EXTINF:-1 tvg-name="Nova Sport 5" tvg-id="Nova.Sport.5.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/Nova_Sport_5_2024.png",Nova Sport 5
-https://176.116.105.82/NovaSport5_HD/index.m3u8
-#EXTINF:-1 tvg-name="Arena Sport 1" tvg-id="Arena.Sport.1.HD.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/Logo_Arena_Sport_TV_1.png",Arena Sport 1
-http://88.212.15.50/live/test_arenasport/playlist.m3u8
-#EXTINF:-1 tvg-name="Arena Sport 2" tvg-id="Arena.Sport.2.HD.sk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/Logo_Arena_Sport_TV_2.png",Arena Sport 2
-http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
-#EXTINF:-1 tvg-name="JOJ Šport" tvg-id="JOJ.Šport.cz" tvg-logo="https://i.imgur.com/QWEY2a5.png",JOJ Šport
-https://live.cdn.joj.sk/live/andromeda/joj_sport-1080.m3u8
 #EXTINF:-1 tvg-name="JOJ Šport 2" tvg-id="JOJ.Šport.2.cz" tvg-logo="https://img.joj.sk/rx/c6a89774-505a-48a4-8ce5-3f26d902e00c.png",JOJ Šport 2
 http://88.212.15.30/live/joj_sport_2_avc/index.m3u8
 #EXTINF:-1 tvg-name="STVR :Šport" tvg-id="STVR.Šport.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%C5%A0port_logo.svg/2560px-%C5%A0port_logo.svg.png",STVR :Šport
