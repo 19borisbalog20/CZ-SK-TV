@@ -149,3 +149,11 @@ http://88.212.15.30/live/joj_sport_2_avc/index.m3u8
 http://212.102.38.45/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="Golf Channel" tvg-id="Golf.Channel.cz" tvg-logo="https://i.postimg.cc/CxzK0w60/golfchannel.png",Golf Channel
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Noe" tvg-id="TVNoe.cz",TV Noe
+https://n105.quickmedia.tv/noe-abr/noe-abr/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Noe+" tvg-id="TVNoePlus.cz" tvg-logo="https://i.imgur.com/p4FtFUl.png",Noe+
+https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshift-0-7200.m3u8
+#EXTINF:-1 tvg-name="TV LUX" tvg-id="TVLux.sk" tvg-logo="https://i.imgur.com/mAMyTkq.png",TV LUX
+https://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="LifeTv" tvg-id="LifeTv.sk" tvg-logo="https://i.imgur.com/jO8kAY2.png",LifeTv
+https://lifetv.mpks.sk/s.m3u8
