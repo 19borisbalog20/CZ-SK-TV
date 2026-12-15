@@ -157,7 +157,4 @@ https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshif
 https://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="LifeTv" tvg-id="LifeTv.sk" tvg-logo="https://i.imgur.com/jO8kAY2.png",LifeTv
 https://lifetv.mpks.sk/s.m3u8
-#EXTINF:-1 tvg-name="TV Doma HD" tvg-id="MarkizaDoma.sk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-doma-sk.png",TV Doma HD
-https://sktv.mxnticek.eu/new/stream.php?ch=Doma
-#EXTINF:-1 tvg-name="TV Doma HD 2" tvg-id="MarkizaDoma.sk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/markiza-doma-sk.png",TV Doma HD 2
-https://unicast.bbxnet.sk/live/doma-hd/playlist.m3u8
+
